@@ -11,3 +11,4 @@ data = [[15000, 10000], [10000,7000], [30000,40000], [50000,70000]]
 
 for month in data:
     print(profit(month[0], month[1]), (profit(month[0], month[1], 20)))
+
